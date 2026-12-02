@@ -39,9 +39,15 @@ sudo ln -s /opt/nvim-linux64/bin/nvim /usr/bin/nvim
 - `]\[+d` to navigate diagnostic. use `<leader>lD` to see all diagnostic.
 - `<leader>lr` to rename Symbol. `<leader>lf` to format buffer. `<leader>la` to get code actions.
 
+## Python
+
+- Install `ty` with `uv tool install ty`. This installs it in an isolated user-level uv environment and exposes the `ty` executable on `PATH`; Neovim then starts it through nvim-lspconfig.
+- Do not add `ty` to Mason's `ensure_installed` on the Microsoft package proxy. Mason requests the exact version pinned by its registry, while the proxy can lag behind. For example, a request for `ty==0.0.115` fails when the proxy only provides releases through `0.0.110`.
+- Keep `ty` managed by uv and upgrade it with `uv tool upgrade ty`. Mason does not automatically fall back to the newest version available from the configured package index.
+
 ## Debugging
 
-- for python, install `pyright, debugpy`, `isort and black` are optional. Then use f9 to toggle breakpoint and f5 to start. more bindings see `space+d`. [sample video by Micah Halter](https://www.youtube.com/watch?v=04z9v0xMDkw)
+- for python, install `debugpy`; `isort and black` are optional. Then use f9 to toggle breakpoint and f5 to start. more bindings see `space+d`. [sample video by Micah Halter](https://www.youtube.com/watch?v=04z9v0xMDkw)
 
 ## neovim lua rpel
 

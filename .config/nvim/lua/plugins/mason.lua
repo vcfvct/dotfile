@@ -9,8 +9,7 @@ end
 -- TODO(woa): Mason has no win_arm64 builds for lua-language-server, stylua, or
 -- tree-sitter-cli. Skip them on Windows on ARM until native packages exist; do
 -- not fall back to win_x64 emulation.
--- Pyright runs on Node.js, including on Windows on ARM.
-local ensure_installed = { "pyright" }
+local ensure_installed = {}
 if not is_windows_arm() then
   vim.list_extend(ensure_installed, {
     -- install language servers
