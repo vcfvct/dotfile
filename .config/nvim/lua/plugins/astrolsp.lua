@@ -35,9 +35,8 @@ return {
       --   return true
       -- end
     },
-    -- Enable Python LSP; mason.lua ensures Pyright is installed.
     servers = {
-      "pyright",
+      "ty",
     },
     -- customize language server configuration passed to `vim.lsp.config`
     -- client specific configuration can also go in `lsp/` in your configuration root (see `:h lsp-config`)
