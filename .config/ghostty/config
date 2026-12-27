@@ -1,7 +1,7 @@
 font-family = "JetBrainsMono Nerd Font"
 font-size = 12
 
-theme = Catppuccin Mocha
+theme = Cobalt2
 
 cursor-style = block
 cursor-style-blink = true
