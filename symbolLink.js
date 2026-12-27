@@ -60,6 +60,7 @@ const path = require('path');
   // dotfiles directories; some are Unix-only
   const dotConfigDirList = [
     'alacritty',
+    'ghostty',
     'hyper',
     'kitty',
     'nvim',
@@ -67,7 +68,7 @@ const path = require('path');
     'wezterm',
     'zathura',
   ];
-  const dotConfigDirsUnixOnly = new Set(['zathura']);
+  const dotConfigDirsUnixOnly = new Set(['ghostty', 'zathura']);
 
   // Build final file list based on platform
   let fileList = commonFiles.slice();

@@ -52,6 +52,7 @@ fish_files=(
 
 config_directories=(
   'alacritty'
+  'ghostty'
   'hyper'
   'kitty'
   'nvim'

@@ -1,0 +1,16 @@
+font-family = "JetBrainsMono Nerd Font"
+font-size = 12
+
+theme = Catppuccin Mocha
+
+cursor-style = block
+cursor-style-blink = true
+cursor-click-to-move = true
+
+window-padding-x = 8
+window-padding-y = 8
+window-decoration = false
+
+shell-integration = detect
+mouse-hide-while-typing = true
+confirm-close-surface = false
