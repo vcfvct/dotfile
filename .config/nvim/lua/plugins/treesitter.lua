@@ -19,6 +19,7 @@ return {
         "vim",
         "markdown",
         "markdown_inline",
+        "mermaid",
         "html",
         "yaml",
         "latex",
